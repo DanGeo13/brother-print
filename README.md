@@ -11,4 +11,4 @@ A small Android app that prints PDFs and photos straight to a Brother HL-L2350DW
 
 ## Build
 Push to GitHub and the included Actions workflow builds `BrotherPrint.apk`
-(Actions tab -> latest run -> Artifacts). Or open the folder in Android Studio and Run.
+(also published to Releases -> "latest"). Or open the folder in Android Studio and Run.
